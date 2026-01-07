@@ -1,0 +1,14 @@
+# OS
+.DS_Store
+
+# Node
+frontend/node_modules
+frontend/dist
+frontend/.vite
+
+# WP uploads/cache
+wordpress/wp-content/uploads
+wordpress/wp-content/cache
+
+# Env
+.env
